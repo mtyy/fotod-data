@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "salt": "4f1OOFMnQqruUmlFs6CYhQ==",
+  "iterations": 600000,
+  "vaults": [
+    "v0",
+    "v1",
+    "v2"
+  ]
+}
